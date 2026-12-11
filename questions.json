@@ -1,0 +1,220 @@
+{
+  "quiz_title": "اختبار الميكروبيولوجي والبيئات والتعقيم",
+  "questions": [
+    {
+      "id": "q01",
+      "source": "IMG-20261211-WA0040.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: يمكن صناعة بيئة غذائية للأصداء.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "false",
+      "explanation": "خطأ؛ لأن فطريات الأصداء متطفلة إجبارية لا يمكن تنميتها على بيئات صناعية."
+    },
+    {
+      "id": "q02",
+      "source": "IMG-20261211-WA0040.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: فطر Riz يمكن عمل بيئة صناعية له.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "true",
+      "explanation": "صح؛ يمكن عمل بيئة صناعية مناسبة لإنماء فطر Rhizopus."
+    },
+    {
+      "id": "q03",
+      "source": "IMG-20261211-WA0040.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: الطحالب يمكن عمل إنماء لها معمليًا.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "true",
+      "explanation": "صح؛ يمكن عمل إنماء للطحالب معمليًا في بيئات مناسبة."
+    },
+    {
+      "id": "q04",
+      "source": "IMG-20261211-WA0040.jpg",
+      "type": "mcq",
+      "text": "اختر: الصبغ البسيط باستخدام أزرق الميثيلين هو:",
+      "options": [
+        {"id": "acidic", "title": "حامضي"},
+        {"id": "basic", "title": "قاعدي"},
+        {"id": "neutral", "title": "متعادل"}
+      ],
+      "answer": "basic",
+      "explanation": "قاعدي؛ أزرق الميثيلين صبغة قاعدية تُستخدم في الصبغ البسيط."
+    },
+    {
+      "id": "q05",
+      "source": "IMG-20261211-WA0040.jpg",
+      "type": "mcq",
+      "text": "اختر: الصبغ المركب باستخدام السفرانين يعتبر:",
+      "options": [
+        {"id": "acidic", "title": "حامضي"},
+        {"id": "basic", "title": "قاعدي"},
+        {"id": "neutral", "title": "متعادل"}
+      ],
+      "answer": "basic",
+      "explanation": "قاعدي؛ السفرانين صبغة قاعدية تُستخدم في الصبغ المركب."
+    },
+    {
+      "id": "q06",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "أكمل / اختر: تعتبر الطحالب من ______ النواة.",
+      "options": [
+        {"id": "eukaryotic", "title": "حقيقي"},
+        {"id": "prokaryotic", "title": "بدائي"},
+        {"id": "acellular", "title": "عديم"}
+      ],
+      "answer": "eukaryotic",
+      "explanation": "حقيقية النواة."
+    },
+    {
+      "id": "q07",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "أكمل / اختر: يستخدم الأوتوكلاف ضغط جوي ______ قياسي (atm).",
+      "options": [
+        {"id": "2", "title": "2"},
+        {"id": "12", "title": "12"},
+        {"id": "15", "title": "15"}
+      ],
+      "answer": "2",
+      "explanation": "2 atm؛ لأن المطلوب هنا الضغط الجوي القياسي (atm) وليس بالرطل لكل بوصة مربعة (15 psi)."
+    },
+    {
+      "id": "q08",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "اختر: إذا علمت أن مساحة الأوتوكلاف هي 20 بوصة فإن الضغط يساوي:",
+      "options": [
+        {"id": "20", "title": "20"},
+        {"id": "15_sq", "title": "15²"},
+        {"id": "300", "title": "300"},
+        {"id": "15", "title": "15"}
+      ],
+      "answer": "300",
+      "explanation": "20 × 15 = 300 رطل لكل بوصة."
+    },
+    {
+      "id": "q09",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "اختر: طريقة أرنولد تستخدم لـ...",
+      "options": [
+        {"id": "bacteria", "title": "بكتيريا"},
+        {"id": "fungi", "title": "فطريات"},
+        {"id": "both", "title": "كلاهما"}
+      ],
+      "answer": "bacteria",
+      "explanation": "تستخدم طريقة أرنولد للبكتيريا."
+    },
+    {
+      "id": "q10",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "اختر: المرشحات هي الطريقة الحديثة للتعقيم وهي تعمل عمل ......",
+      "options": [
+        {"id": "arnold", "title": "معقم أرنولد"},
+        {"id": "autoclave", "title": "الأوتوكلاف"},
+        {"id": "chemical", "title": "المعقمات الكيميائية"}
+      ],
+      "answer": "arnold",
+      "explanation": "معقم أرنولد؛ لأنه يُستخدم لتعقيم المواد التي تفسد في درجات الحرارة العالية."
+    },
+    {
+      "id": "q11",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "اختر: مبدأ تعمل على أساسه المرشحات:",
+      "options": [
+        {"id": "separation", "title": "الفصل"},
+        {"id": "adhesion", "title": "الالتصاق"},
+        {"id": "chemical_reaction", "title": "التفاعل الكيميائي"}
+      ],
+      "answer": "separation",
+      "explanation": "تعمل المرشحات على أساس مبدأ الفصل."
+    },
+    {
+      "id": "q12",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "اختر: مرشح millipore filter مصنوع من:",
+      "options": [
+        {"id": "cellulose_acetate", "title": "أسيتات السليولوز"},
+        {"id": "porcelain", "title": "الخزف"},
+        {"id": "asbestos", "title": "الأسبستوس"}
+      ],
+      "answer": "cellulose_acetate",
+      "explanation": "يُصنع مرشح Millipore من إسترات السليولوز (أسيتات السليولوز)."
+    },
+    {
+      "id": "q13",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: يجب أن تكون البيئات الغذائية توفر بيئة متطابقة للبيئات التي تعيش فيها الميكروبات.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "false",
+      "explanation": "خطأ؛ بل توفر الحد الأدنى من المتطلبات اللازمة لنمو الميكروبات."
+    },
+    {
+      "id": "q14",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "mcq",
+      "text": "كيف يمكن التحكم في درجة حرارة البيئة الغذائية؟",
+      "options": [
+        {"id": "incubator", "title": "الحاضنة"},
+        {"id": "heating", "title": "التسخين"},
+        {"id": "alcohol_70", "title": "بالكحول 70%"}
+      ],
+      "answer": "incubator",
+      "explanation": "يتم التحكم في درجة حرارة البيئة الغذائية باستخدام الحاضنة."
+    },
+    {
+      "id": "q15",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: الأجار هو مادة تصلبية لا يمكن أن أسالتها مرة أخرى.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "false",
+      "explanation": "خطأ؛ يمكن إعادة إسالة الأجار مرة أخرى بالتسخين."
+    },
+    {
+      "id": "q16",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: يختلف الوسط المحدود عن الغير محدود في التركيب الكيميائي في الكمية.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "false",
+      "explanation": "خطأ؛ الاختلاف يكون في الدقة (تحديد المكونات بدقة)."
+    },
+    {
+      "id": "q17",
+      "source": "IMG-20261211-WA0041.jpg",
+      "type": "true_false",
+      "text": "صح أو خطأ: بيئة ماكونكي تعتبر وسط غذائي انتقائي وتحتوي على أملاح الصفراء التي تعتبر مطهرات للبكتيريا الغير معوية.",
+      "options": [
+        {"id": "true", "title": "صح"},
+        {"id": "false", "title": "خطأ"}
+      ],
+      "answer": "true",
+      "explanation": "صح؛ بيئة ماكونكي وسط غذائي انتقائي وتحتوي على أملاح الصفراء التي تثبط البكتيريا غير المعوية."
+    }
+  ]
+}
